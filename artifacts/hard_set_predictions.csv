@@ -1,0 +1,121 @@
+id,note,label,pred_label,top2_label,top1_prob,top2_prob,margin,correct
+H0001,"UA1547: deice pad backed up due to overnight icing, queue of 11 aircraft ahead",WX,ATC,AP,0.4994636,0.20883851,0.2906251,False
+H0002,"AS338: inbound late from JFK, crew now timing out, sourcing reserve",CR,CR,SE,0.97258186,0.0055015576,0.9670803,True
+H0003,"AA920: ground stop due to convective at destination, EDCT pushed 40",ATC,WX,SE,0.9810306,0.0041972185,0.97683334,False
+H0004,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0005,"F92771: crew issue and pax medical concurrent, crew is the gate",CR,CR,SE,0.96887255,0.005864662,0.96300787,True
+H0006,"DL1017: previous leg from PHX held for hydraulic check, arriving late as a result",AC,ATC,WX,0.31666294,0.28781143,0.02885151,False
+H0007,"UA2311: ground stop due to convective at destination, EDCT pushed 50",ATC,WX,PX,0.98087513,0.004345759,0.97652936,False
+H0008,"AS386: ground stop due to convective at destination, EDCT pushed 52",ATC,WX,SE,0.98126274,0.00418803,0.97707474,False
+H0009,"UA4009: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX,ATC,AP,0.51390225,0.17375499,0.34014726,False
+H0010,"WN1165: inbound late from ORD, crew now timing out, sourcing reserve",CR,CR,FL,0.97240573,0.006153276,0.96625245,True
+H0011,"AA3674: crew issue and pax medical concurrent, crew is the gate",CR,CR,SE,0.96967536,0.0058539696,0.9638214,True
+H0012,"NK4933: deice pad backed up due to overnight icing, queue of 13 aircraft ahead",WX,ATC,WX,0.50002354,0.17891319,0.32111037,False
+H0013,"WN4060: inbound late from DEN, crew now timing out, sourcing reserve",CR,CR,FL,0.9725686,0.005476184,0.9670924,True
+H0014,"B6457: late inbound + minor mech writeup, mostly inbound delay",LI,FL,AC,0.5504462,0.35800683,0.19243938,False
+H0015,Pax issue.,PX,AC,PX,0.87048537,0.0878072,0.7826782,False
+H0016,"WN3413: crew issue and pax medical concurrent, crew is the gate",CR,CR,SE,0.9698391,0.0057537393,0.96408534,True
+H0017,"WN585: ground stop due to convective at destination, EDCT pushed 57",ATC,WX,PX,0.9810332,0.0043603634,0.9766728,False
+H0018,"NK1103: ground stop due to convective at destination, EDCT pushed 39",ATC,WX,SE,0.9815369,0.0042340346,0.9773029,False
+H0019,"AA2505: inbound late from IAD, crew now timing out, sourcing reserve",CR,CR,FL,0.97312975,0.0056576105,0.96747214,True
+H0020,"UA2328: late inbound + minor mech writeup, mostly inbound delay",LI,AC,FL,0.6076014,0.25506693,0.35253447,False
+H0021,AS631: gate change and fueling delay both contributing,AP,FL,AC,0.9440237,0.019666143,0.9243576,False
+H0022,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0023,Ground stop.,ATC,WX,ATC,0.74253154,0.21123508,0.5312965,False
+H0024,"AS4123: ground stop due to convective at destination, EDCT pushed 49",ATC,WX,PX,0.98099905,0.0042215665,0.9767775,False
+H0025,"F92575: deice pad backed up due to overnight icing, queue of 13 aircraft ahead",WX,ATC,WX,0.5139318,0.20973325,0.30419856,False
+H0026,"UA2700: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX,ATC,AP,0.4665073,0.22750466,0.23900263,False
+H0027,"DL1184: inbound late from LAX, crew now timing out, sourcing reserve",CR,CR,SE,0.97071785,0.0054529347,0.9652649,True
+H0028,"F92927: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX,ATC,WX,0.472044,0.18753944,0.28450453,False
+H0029,"AS4819: ground stop due to convective at destination, EDCT pushed 79",ATC,WX,PX,0.98112226,0.0042302646,0.976892,False
+H0030,"AS4469: inbound late from PHX, crew now timing out, sourcing reserve",CR,CR,FL,0.9725664,0.0061167832,0.9664496,True
+H0031,"WN383: previous leg from LAS held for hydraulic check, arriving late as a result",AC,WX,ATC,0.4622982,0.22246677,0.23983145,False
+H0032,"NK698: inbound late from PHX, crew now timing out, sourcing reserve",CR,CR,FL,0.9729973,0.0057576043,0.9672397,True
+H0033,"F91243: previous leg from DEN held for hydraulic check, arriving late as a result",AC,WX,ATC,0.4429687,0.23028865,0.21268004,False
+H0034,"DL1998: previous leg from IAD held for hydraulic check, arriving late as a result",AC,AC,WX,0.5444172,0.12984613,0.41457108,True
+H0035,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0036,Mech.,AC,AC,ATC,0.38257274,0.3785768,0.003995955,True
+H0037,"B64167: previous leg from SEA held for hydraulic check, arriving late as a result",AC,WX,ATC,0.4946538,0.2804159,0.2142379,False
+H0038,"UA3423: ground stop due to convective at destination, EDCT pushed 90",ATC,WX,PX,0.98104125,0.0041894754,0.97685176,False
+H0039,WN1380: gate change and fueling delay both contributing,AP,FL,AC,0.92022246,0.026022458,0.8942,False
+H0040,"AA2834: inbound late from ORD, crew now timing out, sourcing reserve",CR,CR,FL,0.97335464,0.0057449555,0.9676097,True
+H0041,"WN1159: ground stop due to convective at destination, EDCT pushed 40",ATC,WX,SE,0.9811793,0.004168628,0.97701067,False
+H0042,"AA732: inbound late from LAX, crew now timing out, sourcing reserve",CR,CR,SE,0.9721406,0.0054748473,0.96666574,True
+H0043,"F94470: ground stop due to convective at destination, EDCT pushed 62",ATC,WX,PX,0.9804914,0.004738404,0.975753,False
+H0044,"AS3399: ground stop due to convective at destination, EDCT pushed 38",ATC,WX,SE,0.9811624,0.004158431,0.977004,False
+H0045,"DL645: previous leg from DFW held for hydraulic check, arriving late as a result",AC,WX,ATC,0.30149594,0.28696227,0.014533669,False
+H0046,Pax issue.,PX,AC,PX,0.87048537,0.0878072,0.7826782,False
+H0047,"AS233: previous leg from SFO held for hydraulic check, arriving late as a result",AC,ATC,WX,0.5387743,0.20782062,0.3309537,False
+H0048,"UA1696: inbound late from SFO, crew now timing out, sourcing reserve",CR,CR,SE,0.9709716,0.0054881237,0.9654835,True
+H0049,"UA1520: inbound late from PHX, crew now timing out, sourcing reserve",CR,CR,FL,0.97227037,0.005811219,0.96645916,True
+H0050,"DL3614: ground stop due to convective at destination, EDCT pushed 74",ATC,WX,SE,0.9812649,0.0041710436,0.9770938,False
+H0051,"F93169: previous leg from JFK held for hydraulic check, arriving late as a result",AC,WX,ATC,0.38862365,0.32646847,0.062155187,False
+H0052,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0053,"AS2257: inbound late from MCO, crew now timing out, sourcing reserve",CR,CR,FL,0.97303265,0.005895508,0.96713716,True
+H0054,"DL1508: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX,ATC,AP,0.49021298,0.2074194,0.28279358,False
+H0055,"AS3791: inbound late from IAD, crew now timing out, sourcing reserve",CR,CR,FL,0.9727664,0.00616881,0.9665976,True
+H0056,"NK2417: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX,ATC,AP,0.49318978,0.18542615,0.30776364,False
+H0057,NK1019: gate change and fueling delay both contributing,AP,FL,AC,0.94236,0.023028666,0.9193313,False
+H0058,"WN2162: previous leg from EWR held for hydraulic check, arriving late as a result",AC,WX,ATC,0.31911883,0.25340596,0.06571287,False
+H0059,"NK1526: inbound late from DFW, crew now timing out, sourcing reserve",CR,CR,FL,0.9710623,0.0057603745,0.96530193,True
+H0060,"B61943: ground stop due to convective at destination, EDCT pushed 57",ATC,WX,PX,0.98108405,0.0042542904,0.97682977,False
+H0061,"AS370: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX,AP,ATC,0.45090473,0.27801317,0.17289156,False
+H0062,Ground stop.,ATC,WX,ATC,0.74253154,0.21123508,0.5312965,False
+H0063,"AA1987: ground stop due to convective at destination, EDCT pushed 81",ATC,WX,PX,0.9807601,0.004626334,0.97613376,False
+H0064,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0065,"DL1827: ground stop due to convective at destination, EDCT pushed 72",ATC,WX,SE,0.9811741,0.0041767335,0.9769974,False
+H0066,AA4792: gate change and fueling delay both contributing,AP,FL,AC,0.9502223,0.019162653,0.93105966,False
+H0067,"AS1477: ground stop due to convective at destination, EDCT pushed 71",ATC,WX,SE,0.98121464,0.0041636764,0.97705096,False
+H0068,"B6176: inbound late from DFW, crew now timing out, sourcing reserve",CR,CR,SE,0.97074383,0.005461793,0.965282,True
+H0069,"AA4009: inbound late from SFO, crew now timing out, sourcing reserve",CR,CR,SE,0.9713175,0.005425233,0.9658923,True
+H0070,"F91091: crew issue and pax medical concurrent, crew is the gate",CR,CR,SE,0.96974486,0.005582561,0.9641623,True
+H0071,"WN4448: ground stop due to convective at destination, EDCT pushed 31",ATC,WX,SE,0.9814632,0.004163478,0.9772997,False
+H0072,"UA530: previous leg from SFO held for hydraulic check, arriving late as a result",AC,ATC,WX,0.39605972,0.28846568,0.10759404,False
+H0073,"B64165: ground stop due to convective at destination, EDCT pushed 37",ATC,WX,PX,0.98058045,0.004511926,0.9760685,False
+H0074,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0075,"WN4468: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX,ATC,WX,0.45949215,0.22089759,0.23859456,False
+H0076,"AA183: ground stop due to convective at destination, EDCT pushed 55",ATC,WX,PX,0.98097676,0.0043662754,0.9766105,False
+H0077,"UA1025: ground stop due to convective at destination, EDCT pushed 86",ATC,WX,PX,0.98058414,0.0045978385,0.9759863,False
+H0078,hold.,WX,ATC,WX,0.76166195,0.18643793,0.57522404,False
+H0079,NK4939: gate change and fueling delay both contributing,AP,FL,AC,0.94785523,0.0183301,0.92952514,False
+H0080,"WN728: late inbound + minor mech writeup, mostly inbound delay",LI,AC,FL,0.63670295,0.24330544,0.3933975,False
+H0081,"AS2387: previous leg from JFK held for hydraulic check, arriving late as a result",AC,ATC,WX,0.39643937,0.3485439,0.04789546,False
+H0082,Crew.,CR,AP,CR,0.27197728,0.1960848,0.07589248,False
+H0083,"F94594: ground stop due to convective at destination, EDCT pushed 31",ATC,WX,PX,0.98121613,0.004279221,0.97693694,False
+H0084,"WN3553: previous leg from SFO held for hydraulic check, arriving late as a result",AC,ATC,WX,0.43090695,0.30339965,0.1275073,False
+H0085,"NK3377: late inbound + minor mech writeup, mostly inbound delay",LI,AC,FL,0.63364303,0.24634805,0.38729498,False
+H0086,"B63596: inbound late from DFW, crew now timing out, sourcing reserve",CR,CR,FL,0.97151643,0.005395061,0.9661214,True
+H0087,"B6420: deice pad backed up due to overnight icing, queue of 11 aircraft ahead",WX,ATC,AP,0.45856228,0.21055374,0.24800855,False
+H0088,"NK4634: previous leg from PHX held for hydraulic check, arriving late as a result",AC,WX,ATC,0.42137572,0.2747969,0.14657882,False
+H0089,"B61403: previous leg from EWR held for hydraulic check, arriving late as a result",AC,WX,ATC,0.38452604,0.27961597,0.104910076,False
+H0090,"NK4100: ground stop due to convective at destination, EDCT pushed 75",ATC,WX,PX,0.98085463,0.004350673,0.97650397,False
+H0091,Mech.,AC,AC,ATC,0.38257274,0.3785768,0.003995955,True
+H0092,"AS2081: previous leg from LAS held for hydraulic check, arriving late as a result",AC,ATC,WX,0.37281817,0.3263117,0.046506464,False
+H0093,"WN3830: previous leg from SFO held for hydraulic check, arriving late as a result",AC,ATC,WX,0.49895096,0.2331341,0.26581687,False
+H0094,Mech.,AC,AC,ATC,0.38257274,0.3785768,0.003995955,True
+H0095,"NK2633: inbound late from JFK, crew now timing out, sourcing reserve",CR,CR,SE,0.97292817,0.0054945564,0.96743363,True
+H0096,hold.,WX,ATC,WX,0.76166195,0.18643793,0.57522404,False
+H0097,"DL2351: previous leg from SFO held for hydraulic check, arriving late as a result",AC,ATC,WX,0.42478925,0.20250516,0.2222841,False
+H0098,"UA3492: ground stop due to convective at destination, EDCT pushed 60",ATC,WX,SE,0.9810034,0.004189562,0.97681385,False
+H0099,Pax issue.,PX,AC,PX,0.87048537,0.0878072,0.7826782,False
+H0100,"WN4467: inbound late from EWR, crew now timing out, sourcing reserve",CR,CR,FL,0.9723079,0.006175421,0.9661325,True
+H0101,"NK2564: inbound late from BOS, crew now timing out, sourcing reserve",CR,CR,SE,0.9734353,0.0052562268,0.96817905,True
+H0102,"DL3342: previous leg from ORD held for hydraulic check, arriving late as a result",AC,WX,AC,0.33020604,0.24981406,0.08039197,False
+H0103,"F93132: late inbound + minor mech writeup, mostly inbound delay",LI,AC,FL,0.628247,0.25923038,0.36901665,False
+H0104,"B64370: ground stop due to convective at destination, EDCT pushed 31",ATC,WX,SE,0.9811049,0.0041771145,0.9769278,False
+H0105,"NK2971: deice pad backed up due to overnight icing, queue of 15 aircraft ahead",WX,ATC,WX,0.48630074,0.19254456,0.2937562,False
+H0106,"AA1397: inbound late from ORD, crew now timing out, sourcing reserve",CR,CR,FL,0.9736066,0.0056338245,0.96797276,True
+H0107,"F9382: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX,ATC,AP,0.4597843,0.21547318,0.24431112,False
+H0108,Mech.,AC,AC,ATC,0.38257274,0.3785768,0.003995955,True
+H0109,"B63296: ground stop due to convective at destination, EDCT pushed 90",ATC,WX,PX,0.9805726,0.0045037214,0.97606885,False
+H0110,"AS195: late inbound + minor mech writeup, mostly inbound delay",LI,AC,FL,0.6747757,0.22684826,0.44792747,False
+H0111,"AA367: previous leg from EWR held for hydraulic check, arriving late as a result",AC,WX,ATC,0.3594897,0.22983266,0.12965705,False
+H0112,"B63644: inbound late from EWR, crew now timing out, sourcing reserve",CR,CR,FL,0.97302014,0.0059671816,0.96705294,True
+H0113,"AS3640: deice pad backed up due to overnight icing, queue of 13 aircraft ahead",WX,ATC,AP,0.49282506,0.20608929,0.28673577,False
+H0114,"AS227: ground stop due to convective at destination, EDCT pushed 56",ATC,WX,PX,0.98097503,0.004372299,0.97660273,False
+H0115,"UA3934: inbound late from ATL, crew now timing out, sourcing reserve",CR,CR,SE,0.9718801,0.005383933,0.96649617,True
+H0116,"WN1668: deice pad backed up due to overnight icing, queue of 10 aircraft ahead",WX,ATC,AP,0.4641753,0.20114881,0.2630265,False
+H0117,"AA1349: crew issue and pax medical concurrent, crew is the gate",CR,CR,LI,0.9692003,0.0058523123,0.963348,True
+H0118,"F9503: previous leg from BOS held for hydraulic check, arriving late as a result",AC,WX,ATC,0.28410652,0.2593206,0.024785936,False
+H0119,"F92434: inbound late from SFO, crew now timing out, sourcing reserve",CR,CR,SE,0.9715828,0.0054316623,0.9661511,True
+H0120,NK1067: gate change and fueling delay both contributing,AP,FL,AC,0.93287045,0.0280516,0.90481883,False

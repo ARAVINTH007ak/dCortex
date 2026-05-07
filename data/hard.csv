@@ -1,0 +1,121 @@
+id,note,primary_label
+H0001,"UA1547: deice pad backed up due to overnight icing, queue of 11 aircraft ahead",WX
+H0002,"AS338: inbound late from JFK, crew now timing out, sourcing reserve",CR
+H0003,"AA920: ATC ground stop due to convective wx at destination, EDCT pushed 40",ATC
+H0004,Crew.,CR
+H0005,"F92771: crew issue and pax medical concurrent, crew is the gate",CR
+H0006,"DL1017: previous leg from PHX held for hydraulic check, AC arriving late as a result",AC
+H0007,"UA2311: ATC ground stop due to convective wx at destination, EDCT pushed 50",ATC
+H0008,"AS386: ATC ground stop due to convective wx at destination, EDCT pushed 52",ATC
+H0009,"UA4009: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX
+H0010,"WN1165: inbound late from ORD, crew now timing out, sourcing reserve",CR
+H0011,"AA3674: crew issue and pax medical concurrent, crew is the gate",CR
+H0012,"NK4933: deice pad backed up due to overnight icing, queue of 13 aircraft ahead",WX
+H0013,"WN4060: inbound late from DEN, crew now timing out, sourcing reserve",CR
+H0014,"B6457: late inbound + minor mech writeup, mostly inbound delay",LI
+H0015,Pax issue.,PX
+H0016,"WN3413: crew issue and pax medical concurrent, crew is the gate",CR
+H0017,"WN585: ATC ground stop due to convective wx at destination, EDCT pushed 57",ATC
+H0018,"NK1103: ATC ground stop due to convective wx at destination, EDCT pushed 39",ATC
+H0019,"AA2505: inbound late from IAD, crew now timing out, sourcing reserve",CR
+H0020,"UA2328: late inbound + minor mech writeup, mostly inbound delay",LI
+H0021,AS631: gate change and fueling delay both contributing,AP
+H0022,Crew.,CR
+H0023,Ground stop.,ATC
+H0024,"AS4123: ATC ground stop due to convective wx at destination, EDCT pushed 49",ATC
+H0025,"F92575: deice pad backed up due to overnight icing, queue of 13 aircraft ahead",WX
+H0026,"UA2700: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX
+H0027,"DL1184: inbound late from LAX, crew now timing out, sourcing reserve",CR
+H0028,"F92927: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX
+H0029,"AS4819: ATC ground stop due to convective wx at destination, EDCT pushed 79",ATC
+H0030,"AS4469: inbound late from PHX, crew now timing out, sourcing reserve",CR
+H0031,"WN383: previous leg from LAS held for hydraulic check, AC arriving late as a result",AC
+H0032,"NK698: inbound late from PHX, crew now timing out, sourcing reserve",CR
+H0033,"F91243: previous leg from DEN held for hydraulic check, AC arriving late as a result",AC
+H0034,"DL1998: previous leg from IAD held for hydraulic check, AC arriving late as a result",AC
+H0035,Crew.,CR
+H0036,Mech.,AC
+H0037,"B64167: previous leg from SEA held for hydraulic check, AC arriving late as a result",AC
+H0038,"UA3423: ATC ground stop due to convective wx at destination, EDCT pushed 90",ATC
+H0039,WN1380: gate change and fueling delay both contributing,AP
+H0040,"AA2834: inbound late from ORD, crew now timing out, sourcing reserve",CR
+H0041,"WN1159: ATC ground stop due to convective wx at destination, EDCT pushed 40",ATC
+H0042,"AA732: inbound late from LAX, crew now timing out, sourcing reserve",CR
+H0043,"F94470: ATC ground stop due to convective wx at destination, EDCT pushed 62",ATC
+H0044,"AS3399: ATC ground stop due to convective wx at destination, EDCT pushed 38",ATC
+H0045,"DL645: previous leg from DFW held for hydraulic check, AC arriving late as a result",AC
+H0046,Pax issue.,PX
+H0047,"AS233: previous leg from SFO held for hydraulic check, AC arriving late as a result",AC
+H0048,"UA1696: inbound late from SFO, crew now timing out, sourcing reserve",CR
+H0049,"UA1520: inbound late from PHX, crew now timing out, sourcing reserve",CR
+H0050,"DL3614: ATC ground stop due to convective wx at destination, EDCT pushed 74",ATC
+H0051,"F93169: previous leg from JFK held for hydraulic check, AC arriving late as a result",AC
+H0052,Crew.,CR
+H0053,"AS2257: inbound late from MCO, crew now timing out, sourcing reserve",CR
+H0054,"DL1508: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX
+H0055,"AS3791: inbound late from IAD, crew now timing out, sourcing reserve",CR
+H0056,"NK2417: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX
+H0057,NK1019: gate change and fueling delay both contributing,AP
+H0058,"WN2162: previous leg from EWR held for hydraulic check, AC arriving late as a result",AC
+H0059,"NK1526: inbound late from DFW, crew now timing out, sourcing reserve",CR
+H0060,"B61943: ATC ground stop due to convective wx at destination, EDCT pushed 57",ATC
+H0061,"AS370: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX
+H0062,Ground stop.,ATC
+H0063,"AA1987: ATC ground stop due to convective wx at destination, EDCT pushed 81",ATC
+H0064,Crew.,CR
+H0065,"DL1827: ATC ground stop due to convective wx at destination, EDCT pushed 72",ATC
+H0066,AA4792: gate change and fueling delay both contributing,AP
+H0067,"AS1477: ATC ground stop due to convective wx at destination, EDCT pushed 71",ATC
+H0068,"B6176: inbound late from DFW, crew now timing out, sourcing reserve",CR
+H0069,"AA4009: inbound late from SFO, crew now timing out, sourcing reserve",CR
+H0070,"F91091: crew issue and pax medical concurrent, crew is the gate",CR
+H0071,"WN4448: ATC ground stop due to convective wx at destination, EDCT pushed 31",ATC
+H0072,"UA530: previous leg from SFO held for hydraulic check, AC arriving late as a result",AC
+H0073,"B64165: ATC ground stop due to convective wx at destination, EDCT pushed 37",ATC
+H0074,Crew.,CR
+H0075,"WN4468: deice pad backed up due to overnight icing, queue of 12 aircraft ahead",WX
+H0076,"AA183: ATC ground stop due to convective wx at destination, EDCT pushed 55",ATC
+H0077,"UA1025: ATC ground stop due to convective wx at destination, EDCT pushed 86",ATC
+H0078,Wx hold.,WX
+H0079,NK4939: gate change and fueling delay both contributing,AP
+H0080,"WN728: late inbound + minor mech writeup, mostly inbound delay",LI
+H0081,"AS2387: previous leg from JFK held for hydraulic check, AC arriving late as a result",AC
+H0082,Crew.,CR
+H0083,"F94594: ATC ground stop due to convective wx at destination, EDCT pushed 31",ATC
+H0084,"WN3553: previous leg from SFO held for hydraulic check, AC arriving late as a result",AC
+H0085,"NK3377: late inbound + minor mech writeup, mostly inbound delay",LI
+H0086,"B63596: inbound late from DFW, crew now timing out, sourcing reserve",CR
+H0087,"B6420: deice pad backed up due to overnight icing, queue of 11 aircraft ahead",WX
+H0088,"NK4634: previous leg from PHX held for hydraulic check, AC arriving late as a result",AC
+H0089,"B61403: previous leg from EWR held for hydraulic check, AC arriving late as a result",AC
+H0090,"NK4100: ATC ground stop due to convective wx at destination, EDCT pushed 75",ATC
+H0091,Mech.,AC
+H0092,"AS2081: previous leg from LAS held for hydraulic check, AC arriving late as a result",AC
+H0093,"WN3830: previous leg from SFO held for hydraulic check, AC arriving late as a result",AC
+H0094,Mech.,AC
+H0095,"NK2633: inbound late from JFK, crew now timing out, sourcing reserve",CR
+H0096,Wx hold.,WX
+H0097,"DL2351: previous leg from SFO held for hydraulic check, AC arriving late as a result",AC
+H0098,"UA3492: ATC ground stop due to convective wx at destination, EDCT pushed 60",ATC
+H0099,Pax issue.,PX
+H0100,"WN4467: inbound late from EWR, crew now timing out, sourcing reserve",CR
+H0101,"NK2564: inbound late from BOS, crew now timing out, sourcing reserve",CR
+H0102,"DL3342: previous leg from ORD held for hydraulic check, AC arriving late as a result",AC
+H0103,"F93132: late inbound + minor mech writeup, mostly inbound delay",LI
+H0104,"B64370: ATC ground stop due to convective wx at destination, EDCT pushed 31",ATC
+H0105,"NK2971: deice pad backed up due to overnight icing, queue of 15 aircraft ahead",WX
+H0106,"AA1397: inbound late from ORD, crew now timing out, sourcing reserve",CR
+H0107,"F9382: deice pad backed up due to overnight icing, queue of 9 aircraft ahead",WX
+H0108,Mech.,AC
+H0109,"B63296: ATC ground stop due to convective wx at destination, EDCT pushed 90",ATC
+H0110,"AS195: late inbound + minor mech writeup, mostly inbound delay",LI
+H0111,"AA367: previous leg from EWR held for hydraulic check, AC arriving late as a result",AC
+H0112,"B63644: inbound late from EWR, crew now timing out, sourcing reserve",CR
+H0113,"AS3640: deice pad backed up due to overnight icing, queue of 13 aircraft ahead",WX
+H0114,"AS227: ATC ground stop due to convective wx at destination, EDCT pushed 56",ATC
+H0115,"UA3934: inbound late from ATL, crew now timing out, sourcing reserve",CR
+H0116,"WN1668: deice pad backed up due to overnight icing, queue of 10 aircraft ahead",WX
+H0117,"AA1349: crew issue and pax medical concurrent, crew is the gate",CR
+H0118,"F9503: previous leg from BOS held for hydraulic check, AC arriving late as a result",AC
+H0119,"F92434: inbound late from SFO, crew now timing out, sourcing reserve",CR
+H0120,NK1067: gate change and fueling delay both contributing,AP

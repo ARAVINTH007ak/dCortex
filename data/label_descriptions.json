@@ -1,0 +1,12 @@
+{
+  "WX": "Weather - thunderstorms, fog, snow, ice, winds, etc.",
+  "LI": "Late inbound - aircraft connection delay from a previous leg.",
+  "CR": "Crew - duty time, sick calls, late crew, reserve sourcing.",
+  "AC": "Aircraft / mechanical - MEL, MX writeup, AC swap.",
+  "ATC": "ATC / airspace / slot / ground stop / flow control.",
+  "PX": "Passenger / boarding issues - missing PAX, medical, denied boarding.",
+  "AP": "Airport / ground - gate change, ramp, deicing, tug, marshaller.",
+  "FL": "Fueling / loading / catering / weight-and-balance.",
+  "OD": "Operational decision - intentional holds, schedule recovery.",
+  "SE": "Security - TSA, sweeps, unattended bags."
+}

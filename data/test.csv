@@ -1,0 +1,401 @@
+id,note,label
+R00001,"Fog at destination, departure delayed",WX
+R00002,"NK4181: ATC reroute for BOS, ETD 34 min out",ATC
+R00003,brake temp out of limits. Eval in progress,AC
+R00004,ATC restriction in effect - miles-in-trail program,ATC
+R00005,"UA3179 - captain timed out, replacement enroute",CR
+R00006,"Wx: fog at EWR, ground stop in effect",WX
+R00007,Maintenance hold - deferred MX item logged,AC
+R00008,Hold 21 min - company decision to hold,OD
+R00009,captain timed out; ops working it,CR
+R00010,"WX hold, thunderstorms. ETD pushed.",WX
+R00011,"UA4887: inbound aircraft late from MIA, knock-on delay 22 min",LI
+R00012,"Icing conditions at destination, departure delayed",WX
+R00013,"GDP at destination to DFW, holding at gate",ATC
+R00014,Mech: cockpit display u/s,AC
+R00015,Holding for TS at field; awaiting clearance,WX
+R00016,"catering late, working it now",FL
+R00017,"UA2533: denied boarding paperwork, boarding paused",PX
+R00018,"AC issue, maintenance write-up, possible swap to spare",AC
+R00019,"Wx: high winds at MCO, ground stop in effect",WX
+R00020,DL4802 delayed 113 due to fog at EWR,WX
+R00021,"F93729: previous leg ran late from BOS, knock-on delay 19 min",LI
+R00022,AA2865 delayed 25 due to TS at field at SEA,WX
+R00023,"boarding slow, cabin not ready; expecting 29 min recovery",PX
+R00024,Passenger-related delay: bag-PAX mismatch,PX
+R00025,WN3414 delayed 34 due to thunderstorms at LAS,WX
+R00026,ATC restriction in effect - miles-in-trail program,ATC
+R00027,"F92781: previous leg ran late from ATL, knock-on delay 59 min",LI
+R00028,"WX hold, convective wx. ETD pushed.",WX
+R00029,Ramp/airport - marshaller delay,AP
+R00030,ATC: flow control restriction,ATC
+R00031,Delay due to crew - FO on rest violation. ETD +69,CR
+R00032,"AA886: AC connection delay, inbound from SFO, knock-on delay 18 min",LI
+R00033,Maintenance hold - brake temp out of limits,AC
+R00034,Loading delay - lav service delay,FL
+R00035,OD: delayed for crew positioning,OD
+R00036,"NK3303: inbound aircraft late from SEA, knock-on delay 46 min",LI
+R00037,F91746 delayed 58 due to low ceiling at BOS,WX
+R00038,Crew issue: captain timed out,CR
+R00039,"crew sick call, sourcing reserve from base",CR
+R00040,"DL2086: inbound aircraft late from JFK, knock-on delay 45 min",LI
+R00041,"Snow at destination, departure delayed",WX
+R00042,OD: holding for connecting passengers,OD
+R00043,"passenger medical, deplaning; expecting 12 min recovery",PX
+R00044,"Low ceiling at destination, departure delayed",WX
+R00045,"Icing conditions at destination, departure delayed",WX
+R00046,"boarding slow, cabin not ready; expecting 29 min recovery",PX
+R00047,"Passenger-related delay: boarding slow, cabin not ready",PX
+R00048,"WN1362: PAX disturbance, LEO called, boarding paused",PX
+R00049,"UA1995: EDCT issued for JFK, ETD 80 min out",ATC
+R00050,"AS1491: GDP at destination for DEN, ETD 148 min out",ATC
+R00051,"FA call-out, sourcing reserve from base",CR
+R00052,Delay due to crew - reserve crew enroute. ETD +37,CR
+R00053,Holding for freezing rain; awaiting clearance,WX
+R00054,"B62636: late inbound crew from EWR, awaiting",CR
+R00055,Airport ops delay: no pushback tug available,AP
+R00056,"F92065: AC connection delay, inbound from EWR, knock-on delay 90 min",LI
+R00057,"AA1586: previous leg ran late from ORD, knock-on delay 31 min",LI
+R00058,"no pushback tug available, awaiting ground",AP
+R00059,"Wx: icing conditions at LAS, ground stop in effect",WX
+R00060,"passenger medical, deplaning; expecting 20 min recovery",PX
+R00061,"crew duty time exceeded, sourcing reserve from base",CR
+R00062,"DL947 - gate change to D25, repositioning",AP
+R00063,"UA1362: AC connection delay, inbound from BOS, knock-on delay 81 min",LI
+R00064,"NK3861: late inbound crew from PHX, awaiting",CR
+R00065,"NK4044 - engine warning, MX inbound",AC
+R00066,Ramp/airport - deicing pad backed up,AP
+R00067,ATC restriction in effect - ATC ground stop,ATC
+R00068,Passenger-related delay: denied boarding paperwork,PX
+R00069,hydraulic check needed. Eval in progress,AC
+R00070,Holding for snow; awaiting clearance,WX
+R00071,Holding for convective wx; awaiting clearance,WX
+R00072,"WX hold, freezing rain. ETD pushed.",WX
+R00073,Airport ops delay: ramp congestion,AP
+R00074,"WX hold, TS at field. ETD pushed.",WX
+R00075,"Wx: low ceiling at JFK, ground stop in effect",WX
+R00076,"AA1008: AC connection delay, inbound from LAX, knock-on delay 53 min",LI
+R00077,"Wx: icing conditions at MIA, ground stop in effect",WX
+R00078,"ground crew shortage, awaiting ground",AP
+R00079,"DL1478: AC connection delay, inbound from MIA, knock-on delay 56 min",LI
+R00080,"AC issue, brake temp out of limits, possible swap to spare",AC
+R00081,Hold 31 min - rebanking decision,OD
+R00082,Delay due to crew - FO on rest violation. ETD +75,CR
+R00083,"DL3707: slot delay for SFO, ETD 178 min out",ATC
+R00084,UA3880 delayed 23 due to TS at field at DEN,WX
+R00085,"Wx: snow at EWR, ground stop in effect",WX
+R00086,"AC issue, tire pressure low, possible swap to spare",AC
+R00087,PAX issue - missing PAX,PX
+R00088,"F9804: inbound aircraft late from SEA, knock-on delay 16 min",LI
+R00089,UA3642: lav service delay,FL
+R00090,"WX hold, TS at field. ETD pushed.",WX
+R00091,ATC restriction in effect - miles-in-trail program,ATC
+R00092,"B63165 - gate change to C15, repositioning",AP
+R00093,"NK824: miles-in-trail program for SFO, ETD 32 min out",ATC
+R00094,Holding for high winds; awaiting clearance,WX
+R00095,Airport ops delay: gate occupied,AP
+R00096,Holding for microburst warning; awaiting clearance,WX
+R00097,Holding for high winds; awaiting clearance,WX
+R00098,"UA2992: AC connection delay, inbound from SFO, knock-on delay 42 min",LI
+R00099,deferred MX item logged. Eval in progress,AC
+R00100,"UA4161: FA short, sourcing from DFW, awaiting",CR
+R00101,"NK3577 - hydraulic check needed, MX inbound",AC
+R00102,Crew issue: crew duty time exceeded,CR
+R00103,"GDP at destination to ORD, holding at gate",ATC
+R00104,"B62724 - deferred MX item logged, MX inbound",AC
+R00105,"NK4621: previous leg ran late from IAD, knock-on delay 76 min",LI
+R00106,Passenger-related delay: denied boarding paperwork,PX
+R00107,Ramp/airport - ground crew shortage,AP
+R00108,"WX hold, thunderstorms. ETD pushed.",WX
+R00109,"B61370: AC connection delay, inbound from PHX, knock-on delay 80 min",LI
+R00110,"AA2314: late inbound crew from IAD, awaiting",CR
+R00111,"miles-in-trail program to ORD, holding at gate",ATC
+R00112,"DL596: GDP at destination for ORD, ETD 63 min out",ATC
+R00113,"fueling truck delayed, working it now",FL
+R00114,OD: company decision to hold,OD
+R00115,UA2280 delayed 43 due to low ceiling at MIA,WX
+R00116,"Wx: microburst warning at EWR, ground stop in effect",WX
+R00117,AS4558 delayed 101 due to fog at ATL,WX
+R00118,"passenger medical, deplaning; expecting 29 min recovery",PX
+R00119,unattended bag investigation,SE
+R00120,"NK4944: ATC reroute for LAX, ETD 58 min out",ATC
+R00121,"Microburst warning at destination, departure delayed",WX
+R00122,Delay due to crew - captain timed out. ETD +39,CR
+R00123,"slot delay to DFW, holding at gate",ATC
+R00124,Ramp/airport - marshaller delay,AP
+R00125,"WX hold, low ceiling. ETD pushed.",WX
+R00126,ATC restriction in effect - EDCT issued,ATC
+R00127,Passenger-related delay: missing PAX,PX
+R00128,"DL2080: AC connection delay, inbound from JFK, knock-on delay 69 min",LI
+R00129,"AC issue, cabin pressurization check, possible swap to spare",AC
+R00130,Loading delay - cargo loading slow,FL
+R00131,"NK787: inbound aircraft late from ORD, knock-on delay 55 min",LI
+R00132,Hold 30 min - rebanking decision,OD
+R00133,B61828 delayed 46 due to thunderstorms at ORD,WX
+R00134,B6576 delayed 14 due to icing conditions at LAS,WX
+R00135,Mech: engine warning,AC
+R00136,ATC restriction in effect - EDCT issued,ATC
+R00137,"UA2359 - gate change to A8, repositioning",AP
+R00138,"FO on rest violation, sourcing reserve from base",CR
+R00139,Passenger-related delay: denied boarding paperwork,PX
+R00140,"ATC reroute to MIA, holding at gate",ATC
+R00141,Delay due to crew - FA call-out. ETD +59,CR
+R00142,"F93943: AC connection delay, inbound from BOS, knock-on delay 26 min",LI
+R00143,"WN870: denied boarding paperwork, boarding paused",PX
+R00144,Delay due to crew - FO on rest violation. ETD +78,CR
+R00145,"ground crew shortage, awaiting ground",AP
+R00146,"B61445: denied boarding paperwork, boarding paused",PX
+R00147,B63414 delayed 51 due to low ceiling at PHX,WX
+R00148,"WX hold, high winds. ETD pushed.",WX
+R00149,"AC issue, engine warning, possible swap to spare",AC
+R00150,Ramp/airport - ground crew shortage,AP
+R00151,reserve crew enroute; ops working it,CR
+R00152,Passenger-related delay: denied boarding paperwork,PX
+R00153,"WN2191: AC connection delay, inbound from EWR, knock-on delay 64 min",LI
+R00154,"PAX disturbance, LEO called; expecting 28 min recovery",PX
+R00155,"Security: cabin search per security advisory, all PAX deplaned",SE
+R00156,unattended bag investigation,SE
+R00157,"crew duty time exceeded, sourcing reserve from base",CR
+R00158,"AC issue, cockpit display u/s, possible swap to spare",AC
+R00159,Maintenance hold - MEL deferral on APU,AC
+R00160,"Wx: thunderstorms at ATL, ground stop in effect",WX
+R00161,Holding for icing conditions; awaiting clearance,WX
+R00162,"Wx: fog at SFO, ground stop in effect",WX
+R00163,Delay due to crew - FO on rest violation. ETD +78,CR
+R00164,Mech: hydraulic check needed,AC
+R00165,Loading delay - weight and balance recompute,FL
+R00166,"WN4672: inbound aircraft late from ORD, knock-on delay 26 min",LI
+R00167,OD: schedule recovery hold,OD
+R00168,"AS4324: AC connection delay, inbound from SFO, knock-on delay 73 min",LI
+R00169,"UA110 - crew sick call, replacement enroute",CR
+R00170,Ramp/airport - marshaller delay,AP
+R00171,AS4871 - delayed for crew positioning per ops,OD
+R00172,"Snow at destination, departure delayed",WX
+R00173,WN2881 - holding for connecting passengers per ops,OD
+R00174,Airport ops delay: gate occupied,AP
+R00175,"B6448: AC connection delay, inbound from ORD, knock-on delay 25 min",LI
+R00176,Mech: MEL deferral on APU,AC
+R00177,"gate occupied, awaiting ground",AP
+R00178,"F9372: AC connection delay, inbound from EWR, knock-on delay 54 min",LI
+R00179,OD: company decision to hold,OD
+R00180,NK3493 delayed 50 due to icing conditions at SFO,WX
+R00181,"F93620: inbound aircraft late from EWR, knock-on delay 30 min",LI
+R00182,"GDP at destination to ATL, holding at gate",ATC
+R00183,"WN731: inbound aircraft late from EWR, knock-on delay 29 min",LI
+R00184,captain timed out; ops working it,CR
+R00185,"WX hold, freezing rain. ETD pushed.",WX
+R00186,"F9596: bag-PAX mismatch, boarding paused",PX
+R00187,Holding for high winds; awaiting clearance,WX
+R00188,PAX issue - denied boarding paperwork,PX
+R00189,Hold 25 min - company decision to hold,OD
+R00190,"AS3949: missing PAX, boarding paused",PX
+R00191,"WX hold, freezing rain. ETD pushed.",WX
+R00192,ATC restriction in effect - ATC ground stop,ATC
+R00193,"DL4210: previous leg ran late from EWR, knock-on delay 17 min",LI
+R00194,"F94013 - cabin pressurization check, MX inbound",AC
+R00195,"AS1189: inbound aircraft late from JFK, knock-on delay 60 min",LI
+R00196,"AA3755: late inbound crew from SFO, awaiting",CR
+R00197,ATC restriction in effect - slot delay,ATC
+R00198,"B63240: previous leg ran late from ATL, knock-on delay 67 min",LI
+R00199,"NK264: previous leg ran late from BOS, knock-on delay 68 min",LI
+R00200,"UA105 - brake temp out of limits, MX inbound",AC
+R00201,Holding for microburst warning; awaiting clearance,WX
+R00202,"B62698 - tire pressure low, MX inbound",AC
+R00203,AA1381: lav service delay,FL
+R00204,Mech: deferred MX item logged,AC
+R00205,"gate occupied, awaiting ground",AP
+R00206,denied boarding paperwork; expecting 5 min recovery,PX
+R00207,"WX hold, TS at field. ETD pushed.",WX
+R00208,"AS1784 - FA call-out, replacement enroute",CR
+R00209,"AA4865: passenger medical, deplaning, boarding paused",PX
+R00210,Mech: brake temp out of limits,AC
+R00211,B62336 - company decision to hold per ops,OD
+R00212,"AC issue, brake temp out of limits, possible swap to spare",AC
+R00213,"UA3697 - captain timed out, replacement enroute",CR
+R00214,AA3856 delayed 120 due to icing conditions at PHX,WX
+R00215,AA4582 delayed 70 due to low ceiling at SFO,WX
+R00216,"WX hold, snow. ETD pushed.",WX
+R00217,Mech: maintenance write-up,AC
+R00218,"Wx: low ceiling at ORD, ground stop in effect",WX
+R00219,Loading delay - lav service delay,FL
+R00220,"WX hold, convective wx. ETD pushed.",WX
+R00221,"crew sick call, sourcing reserve from base",CR
+R00222,Delay due to crew - FO on rest violation. ETD +55,CR
+R00223,Loading delay - weight and balance recompute,FL
+R00224,"reserve crew enroute, sourcing reserve from base",CR
+R00225,"Fog at destination, departure delayed",WX
+R00226,Holding for microburst warning; awaiting clearance,WX
+R00227,Loading delay - weight and balance recompute,FL
+R00228,Airport ops delay: gate occupied,AP
+R00229,crew sick call; ops working it,CR
+R00230,Airport ops delay: no pushback tug available,AP
+R00231,"Wx: snow at MCO, ground stop in effect",WX
+R00232,"B62931: miles-in-trail program for MIA, ETD 104 min out",ATC
+R00233,DL281 - holding for connecting passengers per ops,OD
+R00234,deferred MX item logged. Eval in progress,AC
+R00235,"AC issue, MEL deferral on APU, possible swap to spare",AC
+R00236,UA270 delayed 17 due to low ceiling at EWR,WX
+R00237,"PAX issue - PAX disturbance, LEO called",PX
+R00238,"WN286: FA short, sourcing from ORD, awaiting",CR
+R00239,"EDCT issued to DFW, holding at gate",ATC
+R00240,PAX issue - missing PAX,PX
+R00241,"Wx: snow at SFO, ground stop in effect",WX
+R00242,"AS795: inbound aircraft late from ATL, knock-on delay 53 min",LI
+R00243,"DL4183: AC connection delay, inbound from DEN, knock-on delay 89 min",LI
+R00244,"UA4766: AC connection delay, inbound from ORD, knock-on delay 31 min",LI
+R00245,"AS2638: previous leg ran late from SFO, knock-on delay 69 min",LI
+R00246,"DL1438: previous leg ran late from IAD, knock-on delay 63 min",LI
+R00247,Airport ops delay: gate occupied,AP
+R00248,UA2574 delayed 94 due to high winds at LAX,WX
+R00249,AS1123 - rebanking decision per ops,OD
+R00250,"Passenger-related delay: boarding slow, cabin not ready",PX
+R00251,NK3523 delayed 99 due to freezing rain at DFW,WX
+R00252,"WX hold, low ceiling. ETD pushed.",WX
+R00253,Airport ops delay: ramp congestion,AP
+R00254,Delay due to crew - reserve crew enroute. ETD +61,CR
+R00255,"Wx: convective wx at DEN, ground stop in effect",WX
+R00256,B61020 delayed 39 due to thunderstorms at ORD,WX
+R00257,AS4158 delayed 42 due to microburst warning at IAD,WX
+R00258,PAX issue - denied boarding paperwork,PX
+R00259,"boarding slow, cabin not ready; expecting 20 min recovery",PX
+R00260,"NK533: AC connection delay, inbound from LAX, knock-on delay 77 min",LI
+R00261,ATC restriction in effect - ATC reroute,ATC
+R00262,"WN2448: AC connection delay, inbound from SFO, knock-on delay 23 min",LI
+R00263,AA3903 - holding for connecting passengers per ops,OD
+R00264,UA4149: weight and balance recompute,FL
+R00265,"WX hold, snow. ETD pushed.",WX
+R00266,"AS3071: AC connection delay, inbound from MCO, knock-on delay 43 min",LI
+R00267,"F94437: previous leg ran late from JFK, knock-on delay 33 min",LI
+R00268,ATC: ATC ground stop,ATC
+R00269,ATC restriction in effect - GDP at destination,ATC
+R00270,"AA265: inbound aircraft late from LAX, knock-on delay 73 min",LI
+R00271,security sweep,SE
+R00272,"Low ceiling at destination, departure delayed",WX
+R00273,"AS2973: previous leg ran late from IAD, knock-on delay 34 min",LI
+R00274,Airport ops delay: gate occupied,AP
+R00275,ATC: GDP at destination,ATC
+R00276,"AA260: AC connection delay, inbound from EWR, knock-on delay 73 min",LI
+R00277,Loading delay - lav service delay,FL
+R00278,"AC issue, cockpit display u/s, possible swap to spare",AC
+R00279,"crew sick call, sourcing reserve from base",CR
+R00280,"NK3866 - captain timed out, replacement enroute",CR
+R00281,AS2365 delayed 114 due to high winds at DFW,WX
+R00282,"WX hold, freezing rain. ETD pushed.",WX
+R00283,bag-PAX mismatch; expecting 19 min recovery,PX
+R00284,"crew duty time exceeded, sourcing reserve from base",CR
+R00285,Airport ops delay: gate occupied,AP
+R00286,PAX issue - missing PAX,PX
+R00287,Loading delay - cargo loading slow,FL
+R00288,"WN779 - tire pressure low, MX inbound",AC
+R00289,"ATC reroute to DFW, holding at gate",ATC
+R00290,Mech: deferred MX item logged,AC
+R00291,"NK4666: inbound aircraft late from ORD, knock-on delay 64 min",LI
+R00292,"NK794: previous leg ran late from MIA, knock-on delay 81 min",LI
+R00293,"flow control restriction to LAX, holding at gate",ATC
+R00294,Ramp/airport - deicing pad backed up,AP
+R00295,Holding for icing conditions; awaiting clearance,WX
+R00296,Airport ops delay: gate occupied,AP
+R00297,"AC issue, engine warning, possible swap to spare",AC
+R00298,unattended bag investigation,SE
+R00299,ATC: EDCT issued,ATC
+R00300,"UA2979: AC connection delay, inbound from LAS, knock-on delay 38 min",LI
+R00301,"AS504: AC connection delay, inbound from IAD, knock-on delay 41 min",LI
+R00302,"F94879 - reserve crew enroute, replacement enroute",CR
+R00303,"UA4220: previous leg ran late from LAS, knock-on delay 88 min",LI
+R00304,"PAX issue - passenger medical, deplaning",PX
+R00305,"WX hold, thunderstorms. ETD pushed.",WX
+R00306,"FA call-out, sourcing reserve from base",CR
+R00307,"fueling truck delayed, working it now",FL
+R00308,Airport ops delay: no pushback tug available,AP
+R00309,Mech: maintenance write-up,AC
+R00310,AA4158: cargo loading slow,FL
+R00311,"NK1236: inbound aircraft late from ATL, knock-on delay 58 min",LI
+R00312,"DL1039 - AC swap, MX inbound",AC
+R00313,F91460 delayed 31 due to thunderstorms at PHX,WX
+R00314,security sweep,SE
+R00315,DL1600 delayed 21 due to thunderstorms at JFK,WX
+R00316,"NK3291: previous leg ran late from DFW, knock-on delay 78 min",LI
+R00317,"WN3562: bag-PAX mismatch, boarding paused",PX
+R00318,Ramp/airport - no pushback tug available,AP
+R00319,Maintenance hold - cockpit display u/s,AC
+R00320,"Passenger-related delay: passenger medical, deplaning",PX
+R00321,ATC restriction in effect - ATC ground stop,ATC
+R00322,"B63724: AC connection delay, inbound from MCO, knock-on delay 16 min",LI
+R00323,TSA recheck required,SE
+R00324,Loading delay - weight and balance recompute,FL
+R00325,ATC restriction in effect - slot delay,ATC
+R00326,"boarding slow, cabin not ready; expecting 12 min recovery",PX
+R00327,"Passenger-related delay: PAX disturbance, LEO called",PX
+R00328,"NK4614: AC connection delay, inbound from EWR, knock-on delay 28 min",LI
+R00329,Airport ops delay: ground crew shortage,AP
+R00330,Hold 39 min - delayed for crew positioning,OD
+R00331,"NK2543: AC connection delay, inbound from LAX, knock-on delay 47 min",LI
+R00332,crew sick call; ops working it,CR
+R00333,"UA875: AC connection delay, inbound from SEA, knock-on delay 41 min",LI
+R00334,"Fog at destination, departure delayed",WX
+R00335,"WX hold, freezing rain. ETD pushed.",WX
+R00336,"FA call-out, sourcing reserve from base",CR
+R00337,"Snow at destination, departure delayed",WX
+R00338,"F93528: previous leg ran late from SEA, knock-on delay 50 min",LI
+R00339,Crew issue: FA call-out,CR
+R00340,"Security: cabin search per security advisory, all PAX deplaned",SE
+R00341,"no pushback tug available, awaiting ground",AP
+R00342,Mech: cabin pressurization check,AC
+R00343,cabin search per security advisory,SE
+R00344,"slot delay to LAX, holding at gate",ATC
+R00345,ATC restriction in effect - slot delay,ATC
+R00346,ATC: miles-in-trail program,ATC
+R00347,"NK3359: late inbound crew from JFK, awaiting",CR
+R00348,ATC restriction in effect - miles-in-trail program,ATC
+R00349,Ramp/airport - ground crew shortage,AP
+R00350,"DL3943: AC connection delay, inbound from SEA, knock-on delay 56 min",LI
+R00351,"AC issue, maintenance write-up, possible swap to spare",AC
+R00352,"PAX disturbance, LEO called; expecting 29 min recovery",PX
+R00353,Holding for snow; awaiting clearance,WX
+R00354,NK1873 - delayed for crew positioning per ops,OD
+R00355,AS1763 delayed 113 due to thunderstorms at DFW,WX
+R00356,Delay due to crew - FO on rest violation. ETD +25,CR
+R00357,"Microburst warning at destination, departure delayed",WX
+R00358,"UA835: inbound aircraft late from EWR, knock-on delay 65 min",LI
+R00359,"AS594: AC connection delay, inbound from LAX, knock-on delay 38 min",LI
+R00360,B63628 - holding for connecting passengers per ops,OD
+R00361,"Security: cabin search per security advisory, all PAX deplaned",SE
+R00362,Loading delay - weight and balance recompute,FL
+R00363,"UA248: previous leg ran late from SFO, knock-on delay 60 min",LI
+R00364,"lav service delay, working it now",FL
+R00365,"Snow at destination, departure delayed",WX
+R00366,"DL2606: AC connection delay, inbound from BOS, knock-on delay 75 min",LI
+R00367,"cargo loading slow, working it now",FL
+R00368,Hold 27 min - delayed for crew positioning,OD
+R00369,Passenger-related delay: denied boarding paperwork,PX
+R00370,"Freezing rain at destination, departure delayed",WX
+R00371,"crew duty time exceeded, sourcing reserve from base",CR
+R00372,missing PAX; expecting 17 min recovery,PX
+R00373,ATC restriction in effect - GDP at destination,ATC
+R00374,"AS2350: previous leg ran late from LAS, knock-on delay 24 min",LI
+R00375,OD: company decision to hold,OD
+R00376,OD: schedule recovery hold,OD
+R00377,"Passenger-related delay: boarding slow, cabin not ready",PX
+R00378,"FO on rest violation, sourcing reserve from base",CR
+R00379,"UA4494: missing PAX, boarding paused",PX
+R00380,"F93092: previous leg ran late from BOS, knock-on delay 79 min",LI
+R00381,"Wx: icing conditions at JFK, ground stop in effect",WX
+R00382,"UA4825: previous leg ran late from MIA, knock-on delay 72 min",LI
+R00383,"WX hold, convective wx. ETD pushed.",WX
+R00384,Airport ops delay: marshaller delay,AP
+R00385,Loading delay - weight and balance recompute,FL
+R00386,Loading delay - catering late,FL
+R00387,Holding for fog; awaiting clearance,WX
+R00388,"DL3471: inbound aircraft late from JFK, knock-on delay 57 min",LI
+R00389,"UA2017 - captain timed out, replacement enroute",CR
+R00390,ATC: EDCT issued,ATC
+R00391,Mech: tire pressure low,AC
+R00392,"WN2973: bag-PAX mismatch, boarding paused",PX
+R00393,Crew issue: crew duty time exceeded,CR
+R00394,F91996: lav service delay,FL
+R00395,"DL2878 - captain timed out, replacement enroute",CR
+R00396,ATC: slot delay,ATC
+R00397,"lav service delay, working it now",FL
+R00398,"F93439: late inbound crew from DEN, awaiting",CR
+R00399,UA3384 - delayed for crew positioning per ops,OD
+R00400,Maintenance hold - deferred MX item logged,AC

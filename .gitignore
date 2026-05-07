@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Pytest
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Model checkpoints (too large to commit)
+artifacts/model/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
